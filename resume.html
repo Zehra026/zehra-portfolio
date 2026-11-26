@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Shan-e-Zehra | Software Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root {
+      --primary: #1e293b;
+      --secondary: #475569;
+      --accent: #4f46e5;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+
+    .resume-actions {
+      max-width: 850px;
+      margin: 0 auto 1.5rem auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.2rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    .resume-paper {
+      max-width: 850px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 3rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .name-title h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .contact-info {
+      text-align: right;
+      font-size: 0.9rem;
+      color: var(--secondary);
+    }
+
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+      color: var(--primary);
+    }
+
+    .item {
+      margin-bottom: 1rem;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .item-sub {
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .item-date {
+      font-weight: 500;
+      color: var(--secondary);
+      font-size: 0.85rem;
+    }
+
+    ul {
+      margin: 0.35rem 0 0 1.25rem;
+      padding: 0;
+      font-size: 0.92rem;
+      color: var(--secondary);
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .cert-item {
+      margin-bottom: 0.75rem;
+    }
+
+    .cert-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .cert-issuer {
+      font-size: 0.85rem;
+      color: var(--secondary);
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .resume-actions {
+        display: none;
+      }
+      .resume-paper {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-actions">
+    <a href="index.html" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to Website</a>
+    <button onclick="window.print()" class="btn btn-primary"><i class="fa-solid fa-print"></i> Print / Save as PDF</button>
+  </div>
+
+  <main class="resume-paper">
+    <header>
+      <div class="name-title">
+        <h1>SHAN-E-ZEHRA</h1>
+        <p style="margin: 0.25rem 0 0 0; color: var(--secondary); font-weight: 600;">Software Engineering Student</p>
+      </div>
+      <div class="contact-info">
+        <div><i class="fa-solid fa-phone"></i> +92 3194095183</div>
+        <div><i class="fa-regular fa-envelope"></i> Inbox.shanyrajper064@gmail.com</div>
+        <div><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">Summary</div>
+      <ul>
+        <li>Proactive and detail-oriented Software Engineering student with hands-on experience in software development and systems design.</li>
+        <li>Skilled in technical problem-solving, cross-functional teamwork, and agile methodologies.</li>
+        <li>Strong analytical, communication, and time management capabilities developed through academic projects and practical coding experience.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-title">Education</div>
+      <div class="item">
+        <div class="item-header">
+          <span>BACHELOR'S DEGREE IN SOFTWARE ENGINEERING (BS)</span>
+          <span class="item-date">8th Semester</span>
+        </div>
+        <div class="item-sub">Ziauddin University Faculty of Engineering &amp; Management</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>INTERMEDIATE (HSC) - PRE-MEDICAL</span>
+          <span class="item-date">2021</span>
+        </div>
+        <div class="item-sub">Pak Turk Maarif International School and College</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Projects &amp; Initiatives</div>
+      <ul>
+        <li><strong>Final Year Project (FYP):</strong> Designing a hospital management software system integrated with blockchain technology to ensure secure, transparent, and tamper-proof patient records and data exchange.</li>
+        <li><strong>CBDC Architecture Proposal:</strong> Co-authored a comprehensive Central Bank Digital Currency (CBDC) proposal for SBP-BSC, evaluating global precedents, Pakistan's feasibility, technical architecture, ledger technology, and strategic implementation roadmap.</li>
+        <li><strong>Man-in-the-Middle Attack Simulation:</strong> Simulated a Man-in-the-Middle attack via ARP spoofing on a TP-Link LAN, intercepting and manipulating network traffic to model real-world threat scenarios.</li>
+        <li><strong>Bluetooth-Controlled Robotic Car:</strong> Built a robotic car using Arduino UNO, L298N motor driver, and HC-05 module—enabling smartphone control—and handled full hardware setup including soldering.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="section-title">Experience</div>
+      <div class="item">
+        <div class="item-header">
+          <span>Arch Technologies</span>
+          <span class="item-date">Jan – Feb 2026 (8 Weeks)</span>
+        </div>
+        <div class="item-sub">Cyber Security Intern</div>
+        <ul>
+          <li>Completed Cyber Security Internship and Training Program, gaining hands-on experience in network security, threat simulation, and cybersecurity best practices. Certificate of Completion awarded.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>State Bank of Pakistan-Banking Services Corporation (SBP-BSC)</span>
+          <span class="item-date">2025</span>
+        </div>
+        <div class="item-sub">Intern - Currency Management Department (CMD)</div>
+        <ul>
+          <li>Interned at Currency Management Department (CMD) of SBP-BSC, participating in operational assessments, systems reporting, and organizational development.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Certifications</div>
+      <div class="grid-2">
+        <div class="cert-item">
+          <div class="cert-name">Cybersecurity Internship &amp; Training (2026)</div>
+          <div class="cert-issuer">Arch Technologies — Certificate of Completion</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Blockchain (2025)</div>
+          <div class="cert-issuer">MeshSync</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Python Skill Up (2025)</div>
+          <div class="cert-issuer">Simplilearn</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Project Management - Rel 1 (Beta) (2025)</div>
+          <div class="cert-issuer">Oracle University</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Human Resource Management Department (2025)</div>
+          <div class="cert-issuer">State Bank of Pakistan (SBP)</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Responsive Web Design (HTML, CSS, JS) (2024)</div>
+          <div class="cert-issuer">Aptech Pakistan</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Digital Marketing (2023)</div>
+          <div class="cert-issuer">Zeal, Karachi</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">Skills Overview</div>
+      <div class="grid-2">
+        <div>
+          <strong>Technical Skills:</strong>
+          <ul>
+            <li>Web Development (HTML5, CSS3, JavaScript, Responsive UI)</li>
+            <li>Programming (Python, C/C++)</li>
+            <li>Blockchain &amp; DLT Systems</li>
+            <li>Network Security &amp; Threat Simulation (ARP Spoofing, Traffic Analysis)</li>
+            <li>Hardware / IoT (Arduino UNO, HC-05 Bluetooth, Motor Drivers)</li>
+            <li>MS Office Suite &amp; Systems Documentation</li>
+          </ul>
+        </div>
+        <div>
+          <strong>Soft Skills:</strong>
+          <ul>
+            <li>Analytical Problem-Solving</li>
+            <li>Effective Technical Communication</li>
+            <li>Fast Learner &amp; Adaptability</li>
+            <li>Team Collaboration &amp; Agile Methodologies</li>
+            <li>Time Management &amp; Organization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

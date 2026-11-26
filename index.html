@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shan-E-Zehra — Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Shan-E-Zehra — Proactive Software Engineering student skilled in web development, cybersecurity, and systems design.">
+  <meta name="keywords" content="Shan-E-Zehra, Software Engineer, Portfolio, Web Developer, Cybersecurity, Pakistan">
+  <meta name="author" content="Shan-E-Zehra">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">Loading Portfolio</div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Animated Background -->
+  <div class="bg-mesh"></div>
+  <canvas class="bg-particles" id="particleCanvas"></canvas>
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">Zehra<span>.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="resume.html" target="_blank" class="nav-link">Resume</a></li>
+      <li><a href="#contact" class="nav-link nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Content Wrapper -->
+  <div class="content-wrapper">
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Open to Opportunities
+          </div>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">
+            <span class="gradient-text">Shan-E-Zehra</span>
+          </h1>
+          <p class="hero-title-role">
+            <span class="typed-text" id="typedText"></span>
+          </p>
+          <p class="hero-description">
+            Proactive and detail-oriented Software Engineering student with hands-on experience in software development, cybersecurity, and systems design. Turning complex problems into elegant solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary magnetic-btn">
+              <span>Get in Touch</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#projects" class="btn-secondary magnetic-btn">
+              <span>View Projects</span>
+            </a>
+            <a href="resume.html" target="_blank" class="btn-secondary magnetic-btn">
+              <span>View Resume (PDF)</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3 id="statCerts">0+</h3>
+              <p>Certifications</p>
+            </div>
+            <div class="stat-item">
+              <h3 id="statProjects">0+</h3>
+              <p>Projects</p>
+            </div>
+            <div class="stat-item">
+              <h3 id="statSkills">0+</h3>
+              <p>Tech Skills</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-avatar-wrapper">
+            <div class="hero-avatar-glow"></div>
+            <div class="hero-avatar-ring"></div>
+            <img src="avatar.png" alt="Shan-E-Zehra — Software Engineer" class="hero-avatar">
+            <div class="floating-icon">💻</div>
+            <div class="floating-icon">🔐</div>
+            <div class="floating-icon">⚡</div>
+            <div class="floating-icon">🚀</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section class="about" id="about">
+      <div class="reveal">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Crafting Digital<br>Experiences</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>
+            I'm an <strong style="color: var(--accent-violet-light)">8th semester Software Engineering</strong> student at Ziauddin University Faculty of Engineering & Management with a passion for building impactful digital solutions.
+          </p>
+          <p>
+            My journey spans from building Bluetooth-controlled robotic cars to simulating cybersecurity attacks and co-authoring CBDC proposals for the State Bank of Pakistan. I bring a unique blend of technical expertise and analytical thinking.
+          </p>
+          <p>
+            Skilled in technical problem-solving, cross-functional teamwork, and agile methodologies, I thrive in environments where innovation meets execution.
+          </p>
+
+          <div class="about-highlights stagger-children">
+            <div class="highlight-card reveal">
+              <div class="icon">🎯</div>
+              <h4>Problem Solver</h4>
+              <p>Analytical & detail-oriented</p>
+            </div>
+            <div class="highlight-card reveal">
+              <div class="icon">🤝</div>
+              <h4>Team Player</h4>
+              <p>Cross-functional collaboration</p>
+            </div>
+            <div class="highlight-card reveal">
+              <div class="icon">📈</div>
+              <h4>Fast Learner</h4>
+              <p>Agile & adaptable mindset</p>
+            </div>
+            <div class="highlight-card reveal">
+              <div class="icon">💡</div>
+              <h4>Innovative</h4>
+              <p>Creative technical solutions</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <ul class="about-info-list">
+            <li>
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="label">Full Name</span>
+                <span class="value">Shan-E-Zehra</span>
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="label">Email</span>
+                <span class="value">Inbox.shanyrajper064@gmail.com</span>
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="label">Phone</span>
+                <span class="value">+92 319 409 5183</span>
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1 2 3 6 3s6-2 6-3v-5"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="label">Education</span>
+                <span class="value">BS Software Engineering — Ziauddin University</span>
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="label">Location</span>
+                <span class="value">Karachi, Pakistan</span>
+              </div>
+            </li>
+            <li>
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="label">Status</span>
+                <span class="value" style="color: #10b981;">Open to Opportunities ●</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SKILLS ═══ -->
+    <section class="skills" id="skills">
+      <div class="reveal">
+        <div class="section-label">My Expertise</div>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="section-subtitle">A versatile skill set spanning development, design, and digital strategy — constantly evolving through hands-on projects and certifications.</p>
+      </div>
+
+      <div class="skills-container stagger-children">
+        <div class="skills-category reveal">
+          <div class="skills-category-header">
+            <div class="skills-category-icon tech">⚙️</div>
+            <h3>Technical Skills</h3>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Programming</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Web Designing (HTML, CSS, JS)</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">MS Office Suite</span>
+              <span class="skill-percent">92%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Digital Marketing</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="78"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Python</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Cybersecurity & Threat Simulation</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Blockchain & Smart Contracts</span>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-fill" data-width="82"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-category reveal">
+          <div class="skills-category-header">
+            <div class="skills-category-icon soft">✨</div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="soft-skills-grid">
+            <span class="soft-skill-tag">Communication</span>
+            <span class="soft-skill-tag">Fast Learner</span>
+            <span class="soft-skill-tag">Problem-Solving</span>
+            <span class="soft-skill-tag">Teamwork</span>
+            <span class="soft-skill-tag">Time Management</span>
+            <span class="soft-skill-tag">Analytical Thinking</span>
+            <span class="soft-skill-tag">Agile Methodology</span>
+            <span class="soft-skill-tag">Leadership</span>
+          </div>
+
+          <div style="margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border-subtle);">
+            <div class="skills-category-header" style="margin-bottom: 20px;">
+              <div class="skills-category-icon tech">🛠️</div>
+              <h3>Tools & Technologies</h3>
+            </div>
+            <div class="soft-skills-grid">
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">Blockchain / DLT</span>
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">Arduino</span>
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">Python</span>
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">HTML/CSS/JS</span>
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">Oracle PM</span>
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">Networking</span>
+              <span class="soft-skill-tag" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-violet-light);">Soldering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ EDUCATION ═══ -->
+    <section class="education" id="education">
+      <div class="reveal" style="text-align: center;">
+        <div class="section-label" style="justify-content: center;">Academic Journey</div>
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">My academic foundation that shapes my approach to technology and problem-solving.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022 — Present</span>
+            <h3>Bachelor's Degree in Software Engineering (BS)</h3>
+            <h4>Ziauddin University — Faculty of Engineering & Management</h4>
+            <p>Currently in 8th Semester (Final Year). Focused on software development, blockchain integration, cybersecurity threat modeling, systems design, and agile methodologies.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2019 — 2021</span>
+            <h3>Intermediate (HSC) — Pre-Medical</h3>
+            <h4>Pak Turk Marif International School & College</h4>
+            <p>Completed Higher Secondary Certificate with a Pre-Medical concentration, building a strong foundation in analytical and scientific thinking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ EXPERIENCE ═══ -->
+    <section class="experience" id="experience">
+      <div class="reveal">
+        <div class="section-label">Professional Journey</div>
+        <h2 class="section-title">Work Experience</h2>
+        <p class="section-subtitle">Real-world exposure at one of Pakistan's most prestigious financial institutions.</p>
+      </div>
+
+      <div class="experience-card reveal-scale" style="margin-bottom: 28px;">
+        <div class="experience-header">
+          <div class="experience-org">
+            <div class="experience-org-icon">🛡️</div>
+            <div>
+              <h3>Arch Technologies</h3>
+              <h4>Cyber Security Internship & Training Program</h4>
+            </div>
+          </div>
+          <span class="experience-date">Jan – Feb 2026 (8 Weeks)</span>
+        </div>
+        <p>
+          Completed an intensive Cyber Security Internship and Training Program. Gained practical hands-on experience in enterprise network security, real-world threat simulation, packet capture analysis, attack vector modeling, and defensive cybersecurity best practices. Successfully awarded the Certificate of Completion.
+        </p>
+      </div>
+
+      <div class="experience-card reveal-scale">
+        <div class="experience-header">
+          <div class="experience-org">
+            <div class="experience-org-icon">🏛️</div>
+            <div>
+              <h3>State Bank of Pakistan — BSC</h3>
+              <h4>Internship — Currency Management Department (CMD)</h4>
+            </div>
+          </div>
+          <span class="experience-date">2025</span>
+        </div>
+        <p>
+          Interned at the Currency Management Department (CMD) of the State Bank of Pakistan — Banking Services Corporation. Gained institutional experience in operational banking workflows, co-authored the comprehensive CBDC feasibility proposal, and received recognition from the SBP Human Resource Management Department.
+        </p>
+      </div>
+          </div>
+          <span class="experience-date">SBP-BSC Intern</span>
+        </div>
+        <p>
+          Interned at the Currency Management Department (CMD) of the State Bank of Pakistan — Banking Services Corporation. Gained first-hand experience in institutional operations, contributed to the CBDC feasibility research, and developed analytical insights into Pakistan's monetary infrastructure and digital currency potential.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ PROJECTS ═══ -->
+    <section class="projects" id="projects">
+      <div class="reveal">
+        <div class="section-label">Featured Work</div>
+        <h2 class="section-title">Projects & Initiatives</h2>
+        <p class="section-subtitle">A selection of impactful projects showcasing technical depth across hardware, security, and fintech domains.</p>
+      </div>
+
+      <div class="projects-grid stagger-children">
+        <!-- Project 01: FYP -->
+        <div class="project-card reveal">
+          <div class="project-card-visual">
+            <div class="project-visual-bg fyp">
+              <span class="visual-icon">🏥</span>
+            </div>
+            <div class="overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-number">FINAL YEAR PROJECT (FYP)</span>
+            <h3>Blockchain-Integrated Hospital Management System</h3>
+            <p>Designing and engineering a decentralized hospital management software system integrated with blockchain technology to ensure secure, transparent, and tamper-proof patient medical records (EMR) and trusted data exchange.</p>
+            <div class="project-tags">
+              <span class="project-tag">Blockchain</span>
+              <span class="project-tag">Smart Contracts</span>
+              <span class="project-tag">Healthcare EMR</span>
+              <span class="project-tag">Security</span>
+              <span class="project-tag">FYP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 1: Robotic Car -->
+        <div class="project-card reveal">
+          <div class="project-card-visual">
+            <img src="project-robotics.png" alt="Bluetooth Robotic Car Project">
+            <div class="overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-number">PROJECT 02</span>
+            <h3>Bluetooth-Controlled Robotic Car</h3>
+            <p>Built a smartphone-controlled robotic car using Arduino UNO, L298N motor driver, and HC-05 Bluetooth module. Handled full hardware setup including circuit design and soldering.</p>
+            <div class="project-tags">
+              <span class="project-tag">Arduino UNO</span>
+              <span class="project-tag">HC-05</span>
+              <span class="project-tag">L298N</span>
+              <span class="project-tag">Bluetooth</span>
+              <span class="project-tag">Hardware</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Cybersecurity -->
+        <div class="project-card reveal">
+          <div class="project-card-visual">
+            <div class="project-visual-bg cyber">
+              <span class="visual-icon">🛡️</span>
+            </div>
+            <div class="overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-number">PROJECT 03</span>
+            <h3>Man-in-the-Middle Attack Simulation</h3>
+            <p>Simulated ARP spoofing on a TP-Link LAN to intercept and manipulate network traffic, modeling real-world cybersecurity threat scenarios for educational analysis.</p>
+            <div class="project-tags">
+              <span class="project-tag">ARP Spoofing</span>
+              <span class="project-tag">Networking</span>
+              <span class="project-tag">TP-Link</span>
+              <span class="project-tag">Security</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: CBDC -->
+        <div class="project-card reveal">
+          <div class="project-card-visual">
+            <div class="project-visual-bg cbdc">
+              <span class="visual-icon">🪙</span>
+            </div>
+            <div class="overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <span class="project-number">PROJECT 04</span>
+            <h3>CBDC Proposal for SBP-BSC</h3>
+            <p>Co-authored a comprehensive Central Bank Digital Currency proposal evaluating global precedents, Pakistan's feasibility, technical architecture, ledger technology, and strategic implementation roadmap.</p>
+            <div class="project-tags">
+              <span class="project-tag">Blockchain</span>
+              <span class="project-tag">Fintech</span>
+              <span class="project-tag">Research</span>
+              <span class="project-tag">SBP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CERTIFICATIONS ═══ -->
+    <section class="certifications" id="certifications">
+      <div class="reveal">
+        <div class="section-label">Continuous Learning</div>
+        <h2 class="section-title">Certifications</h2>
+        <p class="section-subtitle">Professional certifications that validate my expertise across diverse technology and management domains.</p>
+      </div>
+
+      <div class="certs-grid stagger-children">
+        <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">📊</div>
+          <h3>Digital Marketing</h3>
+          <p class="cert-issuer">Zeal, Karachi</p>
+          <p class="cert-year">2023</p>
+        </div>
+        <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">🌐</div>
+          <h3>Responsive Web Design (HTML, CSS, JavaScript)</h3>
+          <p class="cert-issuer">Aptech Pakistan</p>
+          <p class="cert-year">2024</p>
+        </div>
+        <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">👥</div>
+          <h3>Human Resource Management Department</h3>
+          <p class="cert-issuer">State Bank of Pakistan (SBP)</p>
+          <p class="cert-year">2025</p>
+        </div>
+        <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">📋</div>
+          <h3>Project Management — Rel 1 (Beta)</h3>
+          <p class="cert-issuer">Oracle University</p>
+          <p class="cert-year">2025</p>
+        </div>
+                <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">⛓️</div>
+          <h3>Blockchain Certification</h3>
+          <p class="cert-issuer">MeshSync</p>
+          <p class="cert-year">2025</p>
+        </div>
+        <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">🐍</div>
+          <h3>Python Programming</h3>
+          <p class="cert-issuer">Simplilearn Skill Up</p>
+          <p class="cert-year">2025</p>
+        </div>
+        <div class="cert-card reveal gradient-border">
+          <div class="cert-icon">🔒</div>
+          <h3>Cybersecurity</h3>
+          <p class="cert-issuer">Arch Technologies</p>
+          <p class="cert-year">2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section class="contact" id="contact">
+      <div class="reveal">
+        <div class="section-label" style="justify-content: center;">Get In Touch</div>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">I'm currently open to internship opportunities and collaborative projects. Let's connect and build something amazing.</p>
+      </div>
+
+      <div class="contact-cards stagger-children">
+        <a href="mailto:Inbox.shanyrajper064@gmail.com" class="contact-card reveal" id="contactEmail">
+          <div class="contact-icon">✉️</div>
+          <h3>Email Me</h3>
+          <p>Inbox.shanyrajper064@gmail.com</p>
+        </a>
+        <a href="tel:+923194095183" class="contact-card reveal" id="contactPhone">
+          <div class="contact-icon">📱</div>
+          <h3>Call Me</h3>
+          <p>+92 319 409 5183</p>
+        </a>
+      </div>
+
+      <div class="cta-banner reveal-scale">
+        <h2>Ready to Start a Project?</h2>
+        <p>Let's collaborate and bring innovative ideas to life.</p>
+        <a href="mailto:Inbox.shanyrajper064@gmail.com" class="btn-primary magnetic-btn">
+          <span>Send a Message</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <p class="copyright">© 2026 Shan-E-Zehra. Crafted with <span class="heart">♥</span></p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // ═══════════════════════════════════════════════
+    // PAGE LOADER
+    // ═══════════════════════════════════════════════
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('pageLoader').classList.add('hidden');
+      }, 1200);
+    });
+
+    // ═══════════════════════════════════════════════
+    // CUSTOM CURSOR
+    // ═══════════════════════════════════════════════
+    const cursorDot = document.getElementById('cursorDot');
+    const cursorRing = document.getElementById('cursorRing');
+    let mouseX = 0, mouseY = 0;
+    let ringX = 0, ringY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursorDot.style.left = mouseX - 4 + 'px';
+      cursorDot.style.top = mouseY - 4 + 'px';
+    });
+
+    function animateRing() {
+      ringX += (mouseX - ringX) * 0.12;
+      ringY += (mouseY - ringY) * 0.12;
+      cursorRing.style.left = ringX - 20 + 'px';
+      cursorRing.style.top = ringY - 20 + 'px';
+      requestAnimationFrame(animateRing);
+    }
+    animateRing();
+
+    // Hover effect on interactive elements
+    const hoverables = document.querySelectorAll('a, button, .project-card, .cert-card, .highlight-card, .soft-skill-tag');
+    hoverables.forEach(el => {
+      el.addEventListener('mouseenter', () => cursorRing.classList.add('hovering'));
+      el.addEventListener('mouseleave', () => cursorRing.classList.remove('hovering'));
+    });
+
+    // ═══════════════════════════════════════════════
+    // PARTICLE SYSTEM
+    // ═══════════════════════════════════════════════
+    const canvas = document.getElementById('particleCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    class Particle {
+      constructor() {
+        this.reset();
+      }
+      reset() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2 + 0.5;
+        this.speedX = (Math.random() - 0.5) * 0.3;
+        this.speedY = (Math.random() - 0.5) * 0.3;
+        this.opacity = Math.random() * 0.4 + 0.1;
+        this.hue = Math.random() > 0.5 ? 263 : 330; // violet or rose
+      }
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = `hsla(${this.hue}, 80%, 65%, ${this.opacity})`;
+        ctx.fill();
+      }
+    }
+
+    // Create particles
+    const particleCount = Math.min(80, Math.floor(window.innerWidth * 0.04));
+    for (let i = 0; i < particleCount; i++) {
+      particles.push(new Particle());
+    }
+
+    function drawLines() {
+      for (let i = 0; i < particles.length; i++) {
+        for (let j = i + 1; j < particles.length; j++) {
+          const dx = particles[i].x - particles[j].x;
+          const dy = particles[i].y - particles[j].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 150) {
+            ctx.beginPath();
+            ctx.strokeStyle = `hsla(263, 80%, 65%, ${0.06 * (1 - dist / 150)})`;
+            ctx.lineWidth = 0.5;
+            ctx.moveTo(particles[i].x, particles[i].y);
+            ctx.lineTo(particles[j].x, particles[j].y);
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        p.update();
+        p.draw();
+      });
+      drawLines();
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // ═══════════════════════════════════════════════
+    // TYPING ANIMATION
+    // ═══════════════════════════════════════════════
+    const roles = [
+      'Software Engineer',
+      'Web Developer',
+      'Blockchain Developer',
+      'Cybersecurity Enthusiast',
+      'Problem Solver',
+      'Digital Marketer'
+    ];
+    const typedText = document.getElementById('typedText');
+    let roleIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    let typeSpeed = 100;
+
+    function typeEffect() {
+      const currentRole = roles[roleIndex];
+
+      if (isDeleting) {
+        typedText.textContent = currentRole.substring(0, charIndex - 1);
+        charIndex--;
+        typeSpeed = 50;
+      } else {
+        typedText.textContent = currentRole.substring(0, charIndex + 1);
+        charIndex++;
+        typeSpeed = 100;
+      }
+
+      if (!isDeleting && charIndex === currentRole.length) {
+        typeSpeed = 2000;
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        roleIndex = (roleIndex + 1) % roles.length;
+        typeSpeed = 400;
+      }
+
+      setTimeout(typeEffect, typeSpeed);
+    }
+    setTimeout(typeEffect, 1500);
+
+    // ═══════════════════════════════════════════════
+    // COUNTER ANIMATION
+    // ═══════════════════════════════════════════════
+    function animateCounter(element, target, suffix = '+') {
+      let current = 0;
+      const increment = target / 40;
+      const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+          current = target;
+          clearInterval(timer);
+        }
+        element.textContent = Math.floor(current) + suffix;
+      }, 40);
+    }
+
+    let statsAnimated = false;
+    function checkStats() {
+      const statsSection = document.querySelector('.hero-stats');
+      if (!statsSection) return;
+      const rect = statsSection.getBoundingClientRect();
+      if (rect.top < window.innerHeight && !statsAnimated) {
+        statsAnimated = true;
+        animateCounter(document.getElementById('statCerts'), 7);
+        animateCounter(document.getElementById('statProjects'), 4);
+        animateCounter(document.getElementById('statSkills'), 10);
+      }
+    }
+
+    // ═══════════════════════════════════════════════
+    // SCROLL REVEAL (Intersection Observer)
+    // ═══════════════════════════════════════════════
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+
+          // Animate skill bars
+          if (entry.target.closest('.skills-category') || entry.target.classList.contains('skills-category')) {
+            const bars = entry.target.querySelectorAll('.skill-bar-fill');
+            bars.forEach((bar, i) => {
+              setTimeout(() => {
+                bar.style.width = bar.getAttribute('data-width') + '%';
+                bar.classList.add('animated');
+              }, i * 150);
+            });
+          }
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
+      observer.observe(el);
+    });
+
+    // ═══════════════════════════════════════════════
+    // NAVBAR SCROLL EFFECT
+    // ═══════════════════════════════════════════════
+    const navbar = document.getElementById('navbar');
+
+    window.addEventListener('scroll', () => {
+      // Navbar background
+      if (window.scrollY > 80) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+
+      // Active nav link
+      const sections = document.querySelectorAll('section[id]');
+      let currentSection = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 200;
+        if (window.scrollY >= sectionTop) {
+          currentSection = section.getAttribute('id');
+        }
+      });
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${currentSection}`) {
+          link.classList.add('active');
+        }
+      });
+
+      // Scroll to top button
+      const scrollTopBtn = document.getElementById('scrollTop');
+      if (window.scrollY > 500) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+
+      // Counter animation
+      checkStats();
+    });
+
+    // ═══════════════════════════════════════════════
+    // SCROLL TO TOP
+    // ═══════════════════════════════════════════════
+    document.getElementById('scrollTop').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ═══════════════════════════════════════════════
+    // MOBILE MENU
+    // ═══════════════════════════════════════════════
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu on link click
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // ═══════════════════════════════════════════════
+    // MAGNETIC BUTTON EFFECT
+    // ═══════════════════════════════════════════════
+    document.querySelectorAll('.magnetic-btn').forEach(btn => {
+      btn.addEventListener('mousemove', (e) => {
+        const rect = btn.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        btn.style.transform = `translate(${x * 0.15}px, ${y * 0.15}px)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+
+    // ═══════════════════════════════════════════════
+    // SMOOTH ANCHOR SCROLL
+    // ═══════════════════════════════════════════════
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offset = 80;
+          const targetPos = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top: targetPos, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ═══════════════════════════════════════════════
+    // 3D TILT EFFECT ON CARDS
+    // ═══════════════════════════════════════════════
+    const tiltCards = document.querySelectorAll('.project-card, .experience-card');
+    tiltCards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg) translateY(-8px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+
+    // ═══════════════════════════════════════════════
+    // INITIAL TRIGGER
+    // ═══════════════════════════════════════════════
+    checkStats();
+  </script>
+
+</body>
+</html>
